@@ -24,11 +24,23 @@ My research interests include developing generalizable models to decode neural s
 Outside of the lab, I like music and watching movies — I'm fascinated by the ideas explored in *Ready Player One* and *The Matrix*. I'm also a big fan of FC Barcelona. ⚽🔵🔴
 
 # 🔥 News
-<!-- - *2026.11*: &nbsp;🎉🎉 Our paper ***MedSEO*** has been accepted by AAAI 2027. -->
-- *2026.10*: &nbsp;🎉🎉 Our paper ***Scratch-AID+*** has been accepted by IEEE BIBM Workshop: AI4BioSig 2026.
+- *2026.12*: &nbsp;🎉🎉 Our paper ***MedSEO*** has been accepted to AAAI 2027.
+- *2026.10*: &nbsp;🎉🎉 Our paper ***Scratch-AID+*** has been accepted to IEEE BIBM Workshop: AI4BioSig 2026.
 - *2025.10*: &nbsp;🎉🎉 Our paper ***CONTINfit-GRNN*** has been published in Journal of Nanoparticle Research. 
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/MedSEO.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[MedSEO: A Dynamic Agentic Framework for Clinical Tasks via Interpretable Specialized Expert Orchestration]()
+
+Dinara Aliyeva<sup>\*</sup>, Farica Zhuang<sup>\*</sup>, **Zhao Zhang**, Shu Yang, Zixuan Wen, Nicholas Knoz, Shyam Sriram, Jinhao Duan, Duy Duong-Tran, Christos Davatzikos, Tianlong Chen, Song Wang, Li Shen
+
+- <sup>\*</sup> indicates equal contribution.
+- We propose MedSEO, a dynamic multimodal agentic framework that adaptively selects agents and contextual information using routing signals from a pretrained Mixture-of-Experts (MoE) backbone conditioned on multimodal patient representations. MedSEO further incorporates a concept bottleneck that maps the gated mixture into clinically meaningful latent concepts, and outperforms existing medical agentic baselines by up to 20.0% in accuracy and 30.8% in macro F1 while reducing agent interactions through adaptive routing.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE BIBM-W 2026</div><img src='images/scratchaid_overview.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -43,21 +55,6 @@ Shu Yang<sup>\*</sup>, Anyu Pan<sup>\*</sup>, Hyowon Shin<sup>\*</sup>, Hongzhuo
 - <sup>\*</sup> indicates equal contribution.
 </div>
 </div>
-
-<!-- MedSEO: hidden for now
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">J. AAAI 2027</div><img src='images/MedSEO.pdf' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MedSEO: A Dynamic Agentic Framework for Clinical Tasks via Interpretable Specialized Expert Orchestration]()
-
-Farica Zhuang<sup>\*</sup>, Dinara Aliyeva<sup>\*</sup>, **Zhao Zhang**, Shu Yang, Zixuan Wen, Nicholas Knoz, Shyam Sriram, Jinhao Duan, Duy Duong-Tran, Christos Davatzikos, Tianlong Chen, Song Wang, Li Shen
-
-- <sup>\*</sup> indicates equal contribution.
-- We present a new framework, Med-MoE, a dynamic agentic framework with an adaptive agent router that assembles a patient-specific team of specialists, guided by patient context and medically-grounded concepts from the specialized MoE backbone, resulting in personalized, sequential collaboration based on the unique diagnostic relevance of each patient's data.
-</div>
-</div>
-
--->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">J. Nanopart. Res. 2025</div><img src='images/CONTINfit-GRNN.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
