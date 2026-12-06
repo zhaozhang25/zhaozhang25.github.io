@@ -37,7 +37,6 @@ Outside of the lab, I like music and watching movies — I'm fascinated by the i
 
 Dinara Aliyeva<sup>\*</sup>, Farica Zhuang<sup>\*</sup>, **Zhao Zhang**, Shu Yang, Zixuan Wen, Nicholas Knoz, Shyam Sriram, Jinhao Duan, Duy Duong-Tran, Christos Davatzikos, Tianlong Chen, Song Wang, Li Shen
 
-- <sup>\*</sup> indicates equal contribution.
 - We propose MedSEO, a dynamic multimodal agentic framework that adaptively selects agents and contextual information using routing signals from a pretrained Mixture-of-Experts (MoE) backbone conditioned on multimodal patient representations. MedSEO further incorporates a concept bottleneck that maps the gated mixture into clinically meaningful latent concepts, and outperforms existing medical agentic baselines by up to 20.0% in accuracy and 30.8% in macro F1 while reducing agent interactions through adaptive routing.
 </div>
 </div>
@@ -52,7 +51,6 @@ Shu Yang<sup>\*</sup>, Anyu Pan<sup>\*</sup>, Hyowon Shin<sup>\*</sup>, Hongzhuo
 [**Code**](https://github.com/PennShenLab/scratch-aid-plus)
 
 - We present Scratch-AID+, a framework for automated mouse scratching detection spanning classic ResNet-based detectors, task-adaptive fine-tuning of video foundation models, and in-context learning with multimodal large language models (MLLMs). Benchmarked on a public dataset and independent cross-laboratory recordings, fine-tuned video foundation models substantially improve generalizability over classic baselines, while frozen MLLMs show promising out-of-the-box few-shot ability.
-- <sup>\*</sup> indicates equal contribution.
 </div>
 </div>
 
@@ -67,6 +65,8 @@ Shu Yang<sup>\*</sup>, Anyu Pan<sup>\*</sup>, Hyowon Shin<sup>\*</sup>, Hongzhuo
 - Our method achieves precise inversion of the particle size distribution for unimodal and bimodal nano-spherical particle systems, with enhanced robustness against noise.
 </div>
 </div>
+
+<sup>\*</sup> indicates equal contribution.
 
 # 🎖 Honors and Awards
 - *2023.05* Meritorious Winner, Mathematical Contest in Modeling(MCM/ICM). 
